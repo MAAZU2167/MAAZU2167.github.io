@@ -6,7 +6,7 @@ HTML files themselves (between <article> and </article>): edit it there, then re
 import io, os, re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE = "https://maazu2167.github.io/"
+SITE = "https://mazcore-games.web.app/"
 PLAY_TERRA = "https://play.google.com/store/apps/details?id=com.mzinteractive.terrashift"
 MAIL_HOUR = "fusioncrafts0@gmail.com"
 MAIL_TERRA = "skylion2053@gmail.com"
@@ -245,3 +245,10 @@ page("404.html", "Page not found | Mazcore Games", "Page not found.",
      """<section class="wrap"><h1>Page not found</h1><p><a href="/">Back to the Mazcore Games home page</a></p></section>""")
 # 404.html is served from any depth, so its links must be absolute.
 write("404.html", re.sub(r'(href|src)="(?!https?:|mailto:|#|/)', r'\1="/', read("404.html")))
+
+# ---------------------------------------------------------------- search engines
+PAGES = ["", "the-last-hour.html", "terrashift.html", "privacy-policies.html", "privacy-policy.html",
+         "terrashift-privacy-policy.html", "terms-of-use.html", "licenses.html", "contact.html"]
+write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+      + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in PAGES) + "</urlset>\n")
+write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")

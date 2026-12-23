@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mazcore-games.web.app/sitemap.xml
