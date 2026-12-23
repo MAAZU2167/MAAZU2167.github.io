@@ -1,3 +1,13 @@
-User-agent: *
+User-agent: Google-adstxt
+Allow: /app-ads.txt
 Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /app-ads.txt
+Allow: /
+
+User-agent: *
+Allow: /app-ads.txt
+Allow: /
+
 Sitemap: https://mazcore-games.web.app/sitemap.xml
