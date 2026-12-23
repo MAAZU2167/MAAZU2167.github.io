@@ -86,3 +86,4 @@ footer { margin-top:4rem; padding:1.5rem 0 2rem; border-top:1px solid var(--line
 .skip { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 .skip:focus { width:auto; height:auto; clip:auto; top:.5rem; left:.5rem; z-index:2; background:#000; padding:.5rem 1rem; }
 @media (max-width:480px) { header .wrap { justify-content:center; } header nav { justify-content:center; } header nav a { padding:0 .5rem; font-size:.9rem; letter-spacing:.04em; } }
+.embedded header { display:none; }

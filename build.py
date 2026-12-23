@@ -52,7 +52,8 @@ def page(name, title, desc, body, theme="", section=None, share="assets/brand/sh
 <meta property="og:image" content="{SITE}{share}">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/icon-48.png">
 <link rel="apple-touch-icon" href="assets/brand/icon-180.png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
+<script src="embed.js"></script>
 </head>
 <body{body_class}>
 <a class="skip" href="#main">Skip to content</a>
